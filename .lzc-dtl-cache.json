@@ -1,0 +1,33 @@
+{
+  "name": "Website Shot",
+  "package": "xyz.mxue.websiteshot",
+  "description": "使用 Website Shot，您可以生成完整的网页屏幕截图。Website Shot 提供了丰富的界面，可以免费在线制作任何类型的网页屏幕截图，没有限制。",
+  "homepage": "https://github.com/Flowko/website-shot",
+  "author": "Flowko",
+  "app_features": [
+    "multi_instance"
+  ],
+  "subdomain": "websiteshot",
+  "version": "0.0.1",
+  "iconPath": "lzc-app-icon.png",
+  "composePath": "docker-compose.yml",
+  "unsupported_platforms": [],
+  "lastRouteType": "from_compose",
+  "port_mappings": {
+    "website-shot_3000_3000": {
+      "use": true,
+      "type": "http",
+      "path": "/",
+      "targetPath": "/"
+    }
+  },
+  "image_flowko1_website-shot": {
+    "originalImage": "flowko1/website-shot",
+    "pushTarget": "lazycat",
+    "newImageName": "registry.lazycat.cloud/mxuexxmy/flowko1/website-shot:816d2e0d66a83e0b",
+    "timestamp": "2025-04-13T06:23:32.563Z"
+  },
+  "website-shot_volume_/usr/src/website-shot/screenshots_action": "emptyDir",
+  "website-shot_volume_/usr/src/website-shot/screenshots_location": "user_data",
+  "website-shot_volume_/usr/src/website-shot/screenshots_subdir": "Website Shot"
+}

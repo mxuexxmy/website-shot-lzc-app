@@ -1,0 +1,21 @@
+lzc-sdk-version: "0.1"
+name: Website Shot
+package: xyz.mxue.websiteshot
+version: 0.0.1
+description: 使用 Website Shot，您可以生成完整的网页屏幕截图。Website Shot 提供了丰富的界面，可以免费在线制作任何类型的网页屏幕截图，没有限制。
+homepage: https://github.com/Flowko/website-shot
+author: Flowko
+application:
+  subdomain: websiteshot
+  background_task: false
+  multi_instance: true
+  gpu_accel: false
+  kvm_accel: false
+  usb_accel: false
+  routes:
+    - /=http://website-shot.xyz.mxue.websiteshot.lzcapp:3000/
+services:
+  website-shot:
+    image: registry.lazycat.cloud/mxuexxmy/flowko1/website-shot:816d2e0d66a83e0b
+    binds:
+      - /lzcapp/run/mnt/home/Website Shot:/usr/src/website-shot/screenshots
